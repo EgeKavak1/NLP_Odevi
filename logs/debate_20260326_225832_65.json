@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Bir araştırmacı şunu iddia ediyor: 'Çalışma süresi arttıkça üretkenlik doğrusal olarak artar, dolayısıyla haftada 80 saat çalışmak 40 saate göre iki kat daha üretken yapar.' Bu argümandaki mantıksal hataları tespit et ve kanıtlarla çürüt.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu (Proponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    }
+  ],
+  "final_answer": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 462,
+  "elapsed_time_sec": 2.103,
+  "agent_count": 3,
+  "timestamp": "20260326_225832_65"
+}

@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "2075 yılında, insanların bilinç yüklemesini (mind uploading) yapabildiği bir dünyada geçen 200 kelimelik bir hikaye yaz. Hikayede etik bir ikilemle karşılaşan bir karakter olsun.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "[Savunucu] Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri (doğruluk, bütünlük, tutarlılık) gözetilerek optimum yanıt üretildi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "[Muhalif] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "[Savunucu] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "[Muhalif] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    }
+  ],
+  "final_answer": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır.",
+  "total_tokens": 583,
+  "elapsed_time_sec": 0.579,
+  "agent_count": 3,
+  "timestamp": "20260324_235946_76"
+}

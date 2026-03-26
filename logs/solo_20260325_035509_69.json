@@ -1,0 +1,17 @@
+{
+  "strategy": "solo",
+  "task": "15 ile 27'yi topla. Sadece sayısal sonucu ver.",
+  "rounds": [
+    {
+      "agent": "Ajan-Solo",
+      "role": "Genel Analist",
+      "round": 1,
+      "message": "Ajan-Solo (Genel Analist rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    }
+  ],
+  "final_answer": "Ajan-Solo (Genel Analist rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+  "total_tokens": 23,
+  "elapsed_time_sec": 0.42,
+  "agent_count": 1,
+  "timestamp": "20260325_035509_69"
+}

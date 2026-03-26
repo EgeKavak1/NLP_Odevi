@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "İklim değişikliğiyle mücadelede bireysel sorumluluk mu yoksa kurumsal/hükümet sorumluluğu mu daha önemlidir? Her iki taraf için de güçlü argümanlar geliştir ve kendi pozisyonunu savun.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "[Voter-1] (Değerlendirici-1 rolünde) Görev analiz edildi. Prompt dikkatlice incelenerek kapsamlı bir yanıt hazırlandı. Sistemin gereksinimlerine uygun, tutarlı ve doğrulanabilir bir çözüm sunuluyor.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "[Voter-2] Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri (doğruluk, bütünlük, tutarlılık) gözetilerek optimum yanıt üretildi.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "[Voter-3] Değerlendirme tamamlandı. Değerlendirici-3 perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan yanıt: Voter-1 (skor: 21.6)",
+      "winner": "Voter-1"
+    }
+  ],
+  "final_answer": "[Voter-1] (Değerlendirici-1 rolünde) Görev analiz edildi. Prompt dikkatlice incelenerek kapsamlı bir yanıt hazırlandı. Sistemin gereksinimlerine uygun, tutarlı ve doğrulanabilir bir çözüm sunuluyor.",
+  "total_tokens": 130,
+  "elapsed_time_sec": 0.35,
+  "agent_count": 3,
+  "timestamp": "20260324_235949_12"
+}

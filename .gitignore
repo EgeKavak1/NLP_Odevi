@@ -1,0 +1,19 @@
+# Sanal ortam
+venv/
+
+# Python önbellek
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# API anahtarı (asla yükleme!)
+.env
+*.env
+
+# Geçici dosyalar
+*.tmp
+*.log

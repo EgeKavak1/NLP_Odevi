@@ -1,0 +1,17 @@
+{
+  "strategy": "solo",
+  "task": "15 ile 27'yi topla. Sadece sayısal sonucu ver.",
+  "rounds": [
+    {
+      "agent": "Ajan-Solo",
+      "role": "Genel Analist",
+      "round": 1,
+      "message": "42"
+    }
+  ],
+  "final_answer": "42",
+  "total_tokens": 111,
+  "elapsed_time_sec": 2.049,
+  "agent_count": 1,
+  "timestamp": "20260326_225416_10"
+}

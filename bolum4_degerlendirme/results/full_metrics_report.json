@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "total_results": 24,
+    "strategies": [
+      "solo",
+      "debate"
+    ],
+    "model": "gemini-2.0-flash"
+  },
+  "tsr": {
+    "solo": 16.67,
+    "debate": 8.33
+  },
+  "te": {
+    "solo": 279.4,
+    "debate": 6903.4
+  },
+  "wcl": {
+    "solo": 1.756,
+    "debate": 20.86
+  },
+  "oqs": {
+    "solo": 5.17,
+    "debate": 5.84
+  },
+  "oqs_per_result": {
+    "T1-01_solo": 5.6,
+    "T1-01_debate": 8.0,
+    "T1-02_solo": 8.0,
+    "T1-02_debate": 10.0,
+    "T1-03_solo": 5.6,
+    "T1-03_debate": 10.0,
+    "T2-01_solo": 5.8,
+    "T2-01_debate": 5.8,
+    "T2-02_solo": 5.65,
+    "T2-02_debate": 4.8,
+    "T2-03_solo": 5.65,
+    "T2-03_debate": 5.8,
+    "T3-01_solo": 4.41,
+    "T3-01_debate": 4.41,
+    "T3-02_solo": 4.32,
+    "T3-02_debate": 4.41,
+    "T3-03_solo": 4.32,
+    "T3-03_debate": 4.41,
+    "T4-01_solo": 4.84,
+    "T4-01_debate": 4.23,
+    "T4-02_solo": 3.95,
+    "T4-02_debate": 4.23,
+    "T4-03_solo": 3.95,
+    "T4-03_debate": 4.01
+  },
+  "cei": {
+    "balanced": {
+      "solo": 0.25,
+      "debate": -0.25
+    },
+    "quality": {
+      "solo": 0.4,
+      "debate": 0.0
+    },
+    "cost": {
+      "solo": 0.2,
+      "debate": -0.4
+    }
+  },
+  "cost": {
+    "solo": {
+      "model": "gemini-2.0-flash",
+      "total_tokens": 3353,
+      "total_cost_usd": 0.000629,
+      "avg_cost_per_task": 5.2e-05,
+      "cost_per_success": 0.000314,
+      "success_count": 2,
+      "total_tasks": 12
+    },
+    "debate": {
+      "model": "gemini-2.0-flash",
+      "total_tokens": 82841,
+      "total_cost_usd": 0.015533,
+      "avg_cost_per_task": 0.001294,
+      "cost_per_success": 0.015533,
+      "success_count": 1,
+      "total_tasks": 12
+    }
+  }
+}

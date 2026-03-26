@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "15 ile 27'yi topla. Sadece sayısal sonucu ver.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    }
+  ],
+  "final_answer": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 310,
+  "elapsed_time_sec": 0.965,
+  "agent_count": 3,
+  "timestamp": "20260325_035510_65"
+}

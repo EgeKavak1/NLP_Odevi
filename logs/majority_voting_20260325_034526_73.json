@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "2075 yılında, insanların bilinç yüklemesini (mind uploading) yapabildiği bir dünyada geçen 200 kelimelik bir hikaye yaz. Hikayede etik bir ikilemle karşılaşan bir karakter olsun.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "Voter-1 Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "Voter-2 (Değerlendirici-2 rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "Voter-3 Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan: Voter-2 skor: 14.0",
+      "winner": "Voter-2"
+    }
+  ],
+  "final_answer": "Voter-2 (Değerlendirici-2 rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+  "total_tokens": 109,
+  "elapsed_time_sec": 0.531,
+  "agent_count": 3,
+  "timestamp": "20260325_034526_73"
+}

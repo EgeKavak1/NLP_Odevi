@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Aşağıdaki metni önce özetle, ardından duygusal tonunu analiz et:\n\n\"Yıllarca çalıştım, her gece geç saatlere kadar uğraştım. Sonunda projem kabul edildi ve ekibim benimle gurur duyduğunu söyledi. Bu başarı benim için çok büyük anlam taşıyor, ama yorgunluğum da o denli büyük.\"",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    }
+  ],
+  "final_answer": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 487,
+  "elapsed_time_sec": 0.933,
+  "agent_count": 3,
+  "timestamp": "20260325_035514_09"
+}

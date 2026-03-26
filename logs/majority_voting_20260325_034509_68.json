@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "Bir e-ticaret sitesi için müşteri memnuniyetini artıracak 3 somut öneri geliştir. Her öneri için: (1) ne yapılacağını, (2) neden etkili olacağını, (3) nasıl ölçüleceğini belirt.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "Voter-1 (Değerlendirici-1 rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "Voter-2 Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "Voter-3 (Değerlendirici-3 rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan: Voter-3 skor: 14.0",
+      "winner": "Voter-3"
+    }
+  ],
+  "final_answer": "Voter-3 (Değerlendirici-3 rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor.",
+  "total_tokens": 115,
+  "elapsed_time_sec": 0.595,
+  "agent_count": 3,
+  "timestamp": "20260325_034509_68"
+}

@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Kedi mi daha iyi evcil hayvan, köpek mi?",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu (Proponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu (Proponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif (Opponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum."
+    }
+  ],
+  "final_answer": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum.",
+  "total_tokens": 342,
+  "elapsed_time_sec": 3.054,
+  "agent_count": 3,
+  "timestamp": "20260326_222007_66"
+}

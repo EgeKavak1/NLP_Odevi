@@ -1,0 +1,17 @@
+{
+  "strategy": "solo",
+  "task": "Sana iki farklı kaynak sunuyorum:\nKaynak A: 'Yapay zeka önümüzdeki 10 yılda tüm beyaz yakalı işlerin %50'sini ortadan kaldıracak.'\nKaynak B: 'Yapay zeka yeni iş kategorileri yaratarak net istihdam artışına yol açacak.'\n\nBu iki çelişkili kaynağı eleştirel olarak değerlendir ve kendi sentezini sun.",
+  "rounds": [
+    {
+      "agent": "Ajan-Solo",
+      "role": "Genel Analist",
+      "round": 1,
+      "message": "Ajan-Solo Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    }
+  ],
+  "final_answer": "Ajan-Solo Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+  "total_tokens": 54,
+  "elapsed_time_sec": 0.66,
+  "agent_count": 1,
+  "timestamp": "20260326_225833_32"
+}

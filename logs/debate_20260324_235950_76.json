@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Eğer şehirler yaşayan organizmalar olsaydı, İstanbul hangi tür canlıya benzerdi? Bu metaforu kullanarak İstanbul'un tarihsel gelişimini, kültürel katmanlarını ve güncel sorunlarını açıkla.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "[Savunucu] Değerlendirme tamamlandı. Proponent perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "[Muhalif] Değerlendirme tamamlandı. Opponent perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "[Savunucu] Değerlendirme tamamlandı. Proponent perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "[Muhalif] Değerlendirme tamamlandı. Opponent perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    }
+  ],
+  "final_answer": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır.",
+  "total_tokens": 540,
+  "elapsed_time_sec": 0.587,
+  "agent_count": 3,
+  "timestamp": "20260324_235950_76"
+}

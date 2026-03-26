@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "İklim değişikliğiyle mücadelede bireysel sorumluluk mu yoksa kurumsal/hükümet sorumluluğu mu daha önemlidir? Her iki taraf için de güçlü argümanlar geliştir ve kendi pozisyonunu savun.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum."
+    }
+  ],
+  "final_answer": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum.",
+  "total_tokens": 392,
+  "elapsed_time_sec": 1.741,
+  "agent_count": 3,
+  "timestamp": "20260326_225843_04"
+}

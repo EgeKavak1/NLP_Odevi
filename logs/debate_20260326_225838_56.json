@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Bir şirket, çalışanlarının rıza almaksızın iletişimlerini izlemek istediğini açıklıyor. Şirket bunu 'verimliliği artırmak ve güvenliği sağlamak' gerekçesiyle savunuyor. Bu durumu etik, hukuki ve pratik açıdan eleştirel olarak değerlendir.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi."
+    }
+  ],
+  "final_answer": "Hakem Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 422,
+  "elapsed_time_sec": 2.498,
+  "agent_count": 3,
+  "timestamp": "20260326_225838_56"
+}

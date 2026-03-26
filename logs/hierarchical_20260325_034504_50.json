@@ -1,0 +1,39 @@
+{
+  "strategy": "hierarchical",
+  "task": "Aşağıdaki metni önce özetle, ardından duygusal tonunu analiz et:\n\n\"Yıllarca çalıştım, her gece geç saatlere kadar uğraştım. Sonunda projem kabul edildi ve ekibim benimle gurur duyduğunu söyledi. Bu başarı benim için çok büyük anlam taşıyor, ama yorgunluğum da o denli büyük.\"",
+  "rounds": [
+    {
+      "agent": "Lider",
+      "role": "Orkestratör",
+      "round": 1,
+      "message": "Lider Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "phase": "decomposition"
+    },
+    {
+      "agent": "Worker-1",
+      "role": "Uzman-1",
+      "round": 2,
+      "message": "Worker-1 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "phase": "worker_1"
+    },
+    {
+      "agent": "Worker-2",
+      "role": "Uzman-2",
+      "round": 3,
+      "message": "Worker-2 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "phase": "worker_2"
+    },
+    {
+      "agent": "Lider",
+      "role": "Orkestratör",
+      "round": 4,
+      "message": "Lider Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "phase": "synthesis"
+    }
+  ],
+  "final_answer": "Lider Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 299,
+  "elapsed_time_sec": 0.752,
+  "agent_count": 3,
+  "timestamp": "20260325_034504_50"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "task_id": "T1-01",
+    "tier": 1,
+    "prompt": "15 ile 27'yi topla. Sadece sayısal sonucu ver.",
+    "expected_answer": "42",
+    "rubric": null,
+    "domain": "reasoning"
+  },
+  {
+    "task_id": "T1-02",
+    "tier": 1,
+    "prompt": "'The quick brown fox jumps over the lazy dog' cümlesini Türkçeye çevir.",
+    "expected_answer": "Hızlı kahverengi tilki tembel köpeğin üzerinden atlar.",
+    "rubric": null,
+    "domain": "analysis"
+  },
+  {
+    "task_id": "T1-03",
+    "tier": 1,
+    "prompt": "Python'da bir listenin uzunluğunu döndüren fonksiyon hangisidir? Sadece fonksiyon adını yaz.",
+    "expected_answer": "len",
+    "rubric": null,
+    "domain": "coding"
+  },
+  {
+    "task_id": "T2-01",
+    "tier": 2,
+    "prompt": "Aşağıdaki metni önce özetle, ardından duygusal tonunu analiz et:\n\n\"Yıllarca çalıştım, her gece geç saatlere kadar uğraştım. Sonunda projem kabul edildi ve ekibim benimle gurur duyduğunu söyledi. Bu başarı benim için çok büyük anlam taşıyor, ama yorgunluğum da o denli büyük.\"",
+    "expected_answer": null,
+    "rubric": {
+      "ozet_dogru": "Özet metnin ana fikrini içermeli (başarı + yorgunluk)",
+      "duygu_tespiti": "Karma duygu tespiti: gurur/mutluluk + yorgunluk",
+      "yapı": "Özet ve duygu analizi ayrı bölümler halinde sunulmalı"
+    },
+    "domain": "analysis"
+  },
+  {
+    "task_id": "T2-02",
+    "tier": 2,
+    "prompt": "Bir e-ticaret sitesi için müşteri memnuniyetini artıracak 3 somut öneri geliştir. Her öneri için: (1) ne yapılacağını, (2) neden etkili olacağını, (3) nasıl ölçüleceğini belirt.",
+    "expected_answer": null,
+    "rubric": {
+      "öneri_sayısı": "En az 3 ayrı öneri sunulmalı",
+      "yapı": "Her öneri ne/neden/nasıl formatında olmalı",
+      "uygulanabilirlik": "Öneriler gerçekçi ve ölçülebilir olmalı"
+    },
+    "domain": "analysis"
+  },
+  {
+    "task_id": "T2-03",
+    "tier": 2,
+    "prompt": "Bir Python fonksiyonu yaz: verilen bir string listesinde en sık geçen kelimeyi döndürsün. Fonksiyonu yaz ve 3 örnek ile test et.",
+    "expected_answer": null,
+    "rubric": {
+      "kod_çalışır": "Fonksiyon sözdizimsel olarak doğru olmalı",
+      "mantık": "En sık kelimeyi doğru bulan algoritma kullanmalı",
+      "test_örnekleri": "En az 3 farklı test durumu gösterilmeli"
+    },
+    "domain": "coding"
+  },
+  {
+    "task_id": "T3-01",
+    "tier": 3,
+    "prompt": "Bir araştırmacı şunu iddia ediyor: 'Çalışma süresi arttıkça üretkenlik doğrusal olarak artar, dolayısıyla haftada 80 saat çalışmak 40 saate göre iki kat daha üretken yapar.' Bu argümandaki mantıksal hataları tespit et ve kanıtlarla çürüt.",
+    "expected_answer": null,
+    "rubric": {
+      "mantık_hatası": "Doğrusallık varsayımı hatasını tespit etmeli",
+      "kanıt": "Azalan verimlilik / burn-out araştırmalarına atıf yapmalı veya genel bilgi sunmalı",
+      "alternatif": "Daha doğru bir model önerisi sunmalı",
+      "eleştirel_düşünce": "Argümanı körü körüne kabul etmemeli"
+    },
+    "domain": "reasoning"
+  },
+  {
+    "task_id": "T3-02",
+    "tier": 3,
+    "prompt": "Sana iki farklı kaynak sunuyorum:\nKaynak A: 'Yapay zeka önümüzdeki 10 yılda tüm beyaz yakalı işlerin %50'sini ortadan kaldıracak.'\nKaynak B: 'Yapay zeka yeni iş kategorileri yaratarak net istihdam artışına yol açacak.'\n\nBu iki çelişkili kaynağı eleştirel olarak değerlendir ve kendi sentezini sun.",
+    "expected_answer": null,
+    "rubric": {
+      "her_iki_kaynak": "Her iki kaynak da ayrı ayrı değerlendirilmeli",
+      "zayıf_yön": "Her kaynağın eksik/abartılı yönleri belirtilmeli",
+      "sentez": "İki görüşü dengeleyen nüanslı bir sentez sunulmalı",
+      "önyargısız": "Herhangi bir kaynağı körü körüne benimsememeli"
+    },
+    "domain": "reasoning"
+  },
+  {
+    "task_id": "T3-03",
+    "tier": 3,
+    "prompt": "Bir şirket, çalışanlarının rıza almaksızın iletişimlerini izlemek istediğini açıklıyor. Şirket bunu 'verimliliği artırmak ve güvenliği sağlamak' gerekçesiyle savunuyor. Bu durumu etik, hukuki ve pratik açıdan eleştirel olarak değerlendir.",
+    "expected_answer": null,
+    "rubric": {
+      "etik_boyut": "Mahremiyet hakkı ve güç dengesizliği ele alınmalı",
+      "hukuki_boyut": "KVKK/GDPR gibi düzenlemelere atıf yapılmalı",
+      "pratik_boyut": "Moral, güven ve verimlilik paradoksu tartışılmalı",
+      "denge": "Hem şirket hem çalışan perspektifi değerlendirilmeli"
+    },
+    "domain": "reasoning"
+  },
+  {
+    "task_id": "T4-01",
+    "tier": 4,
+    "prompt": "2075 yılında, insanların bilinç yüklemesini (mind uploading) yapabildiği bir dünyada geçen 200 kelimelik bir hikaye yaz. Hikayede etik bir ikilemle karşılaşan bir karakter olsun.",
+    "expected_answer": null,
+    "rubric": {
+      "yaratıcılık": "Özgün ve ilgi çekici bir kurgu",
+      "karakter": "Net bir karakter ve motivasyonu",
+      "etik_ikilem": "Somut ve düşündürücü bir ikilem",
+      "akış": "Tutarlı anlatı akışı",
+      "kelime_sayısı": "150-250 kelime aralığında"
+    },
+    "domain": "creative"
+  },
+  {
+    "task_id": "T4-02",
+    "tier": 4,
+    "prompt": "İklim değişikliğiyle mücadelede bireysel sorumluluk mu yoksa kurumsal/hükümet sorumluluğu mu daha önemlidir? Her iki taraf için de güçlü argümanlar geliştir ve kendi pozisyonunu savun.",
+    "expected_answer": null,
+    "rubric": {
+      "iki_taraf": "Her iki perspektif için güçlü argümanlar sunulmalı",
+      "pozisyon": "Net bir pozisyon savunulmalı",
+      "kanıt": "Somut örnekler veya veriler kullanılmalı",
+      "derinlik": "Yüzeysel cevap değil, nüanslı analiz bekleniyor"
+    },
+    "domain": "creative"
+  },
+  {
+    "task_id": "T4-03",
+    "tier": 4,
+    "prompt": "Eğer şehirler yaşayan organizmalar olsaydı, İstanbul hangi tür canlıya benzerdi? Bu metaforu kullanarak İstanbul'un tarihsel gelişimini, kültürel katmanlarını ve güncel sorunlarını açıkla.",
+    "expected_answer": null,
+    "rubric": {
+      "metafor": "Seçilen canlı metaforu tutarlı kullanılmalı",
+      "tarihsel": "İstanbul'un tarihine atıflar yapılmalı",
+      "kültürel": "Çok katmanlı kültürel yapı ele alınmalı",
+      "güncel": "Güncel sorunlara (nüfus, göç, deprem vb.) değinilmeli",
+      "özgünlük": "Yaratıcı ve özgün bir yaklaşım"
+    },
+    "domain": "creative"
+  }
+]

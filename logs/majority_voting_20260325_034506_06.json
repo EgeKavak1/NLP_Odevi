@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "Aşağıdaki metni önce özetle, ardından duygusal tonunu analiz et:\n\n\"Yıllarca çalıştım, her gece geç saatlere kadar uğraştım. Sonunda projem kabul edildi ve ekibim benimle gurur duyduğunu söyledi. Bu başarı benim için çok büyük anlam taşıyor, ama yorgunluğum da o denli büyük.\"",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "Voter-1 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "Voter-2 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "Voter-3 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan: Voter-3 skor: 12.0",
+      "winner": "Voter-3"
+    }
+  ],
+  "final_answer": "Voter-3 Metin analizi tamamlandı. Ana temalar belirlendi, destekleyici kanıtlar değerlendirildi, sonuçlar sentezlendi.",
+  "total_tokens": 159,
+  "elapsed_time_sec": 0.59,
+  "agent_count": 3,
+  "timestamp": "20260325_034506_06"
+}

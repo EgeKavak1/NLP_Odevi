@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "Eğer şehirler yaşayan organizmalar olsaydı, İstanbul hangi tür canlıya benzerdi? Bu metaforu kullanarak İstanbul'un tarihsel gelişimini, kültürel katmanlarını ve güncel sorunlarını açıkla.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "Voter-1 Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "Voter-2 Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "Voter-3 Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan: Voter-3 skor: 12.0",
+      "winner": "Voter-3"
+    }
+  ],
+  "final_answer": "Voter-3 Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri gözetilerek optimum yanıt üretildi.",
+  "total_tokens": 101,
+  "elapsed_time_sec": 0.464,
+  "agent_count": 3,
+  "timestamp": "20260325_034533_74"
+}

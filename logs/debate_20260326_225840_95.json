@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "2075 yılında, insanların bilinç yüklemesini (mind uploading) yapabildiği bir dünyada geçen 200 kelimelik bir hikaye yaz. Hikayede etik bir ikilemle karşılaşan bir karakter olsun.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "Savunucu Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "Muhalif (Opponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "Savunucu (Proponent rolünde) Görev analiz edildi. Kapsamlı yanıt hazırlandı. Tutarlı ve doğrulanabilir çözüm sunuluyor."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "Muhalif Değerlendirme tamamlandı. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum."
+    }
+  ],
+  "final_answer": "Hakem Hakemlik değerlendirmesi: Argümanları inceledim. Her iki tarafın güçlü ve zayıf yönlerini değerlendirerek nesnel karar veriyorum.",
+  "total_tokens": 413,
+  "elapsed_time_sec": 1.747,
+  "agent_count": 3,
+  "timestamp": "20260326_225840_95"
+}

@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "'The quick brown fox jumps over the lazy dog' cümlesini Türkçeye çevir.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "Voter-1 Çeviri görevi: Metni kaynak dilden hedef dile çevirirken anlam bütünlüğünü koruyorum.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "Voter-2 Çeviri görevi: Metni kaynak dilden hedef dile çevirirken anlam bütünlüğünü koruyorum.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "Voter-3 Çeviri görevi: Metni kaynak dilden hedef dile çevirirken anlam bütünlüğünü koruyorum.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan: Voter-3 skor: 12.0",
+      "winner": "Voter-3"
+    }
+  ],
+  "final_answer": "Voter-3 Çeviri görevi: Metni kaynak dilden hedef dile çevirirken anlam bütünlüğünü koruyorum.",
+  "total_tokens": 72,
+  "elapsed_time_sec": 0.521,
+  "agent_count": 3,
+  "timestamp": "20260325_034458_63"
+}

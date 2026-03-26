@@ -1,0 +1,39 @@
+{
+  "strategy": "majority_voting",
+  "task": "Bir araştırmacı şunu iddia ediyor: 'Çalışma süresi arttıkça üretkenlik doğrusal olarak artar, dolayısıyla haftada 80 saat çalışmak 40 saate göre iki kat daha üretken yapar.' Bu argümandaki mantıksal hataları tespit et ve kanıtlarla çürüt.",
+  "rounds": [
+    {
+      "agent": "Voter-1",
+      "role": "Değerlendirici-1",
+      "round": 1,
+      "message": "[Voter-1] Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri (doğruluk, bütünlük, tutarlılık) gözetilerek optimum yanıt üretildi.",
+      "vote_id": 0
+    },
+    {
+      "agent": "Voter-2",
+      "role": "Değerlendirici-2",
+      "round": 1,
+      "message": "[Voter-2] Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri (doğruluk, bütünlük, tutarlılık) gözetilerek optimum yanıt üretildi.",
+      "vote_id": 1
+    },
+    {
+      "agent": "Voter-3",
+      "role": "Değerlendirici-3",
+      "round": 1,
+      "message": "[Voter-3] Değerlendirme tamamlandı. Değerlendirici-3 perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+      "vote_id": 2
+    },
+    {
+      "agent": "VotingSystem",
+      "role": "aggregator",
+      "round": 2,
+      "message": "Kazanan yanıt: Voter-3 (skor: 20.6)",
+      "winner": "Voter-3"
+    }
+  ],
+  "final_answer": "[Voter-3] Değerlendirme tamamlandı. Değerlendirici-3 perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı.",
+  "total_tokens": 153,
+  "elapsed_time_sec": 0.329,
+  "agent_count": 3,
+  "timestamp": "20260324_235941_01"
+}

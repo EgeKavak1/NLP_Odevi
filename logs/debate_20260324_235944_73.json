@@ -1,0 +1,41 @@
+{
+  "strategy": "debate",
+  "task": "Bir şirket, çalışanlarının rıza almaksızın iletişimlerini izlemek istediğini açıklıyor. Şirket bunu 'verimliliği artırmak ve güvenliği sağlamak' gerekçesiyle savunuyor. Bu durumu etik, hukuki ve pratik açıdan eleştirel olarak değerlendir.",
+  "rounds": [
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 1,
+      "message": "[Savunucu] (Proponent rolünde) Görev analiz edildi. Prompt dikkatlice incelenerek kapsamlı bir yanıt hazırlandı. Sistemin gereksinimlerine uygun, tutarlı ve doğrulanabilir bir çözüm sunuluyor."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 1,
+      "message": "[Muhalif] (Opponent rolünde) Görev analiz edildi. Prompt dikkatlice incelenerek kapsamlı bir yanıt hazırlandı. Sistemin gereksinimlerine uygun, tutarlı ve doğrulanabilir bir çözüm sunuluyor."
+    },
+    {
+      "agent": "Savunucu",
+      "role": "proponent",
+      "round": 2,
+      "message": "[Savunucu] Değerlendirme tamamlandı. Proponent perspektifinden bakıldığında bu görev çok boyutlu bir yaklaşım gerektiriyor. Yapısal analiz, bağlamsal değerlendirme ve sentez aşamaları uygulandı."
+    },
+    {
+      "agent": "Muhalif",
+      "role": "opponent",
+      "round": 2,
+      "message": "[Muhalif] Sonuç: Görev başarıyla işlendi. Çoklu değerlendirme kriterleri (doğruluk, bütünlük, tutarlılık) gözetilerek optimum yanıt üretildi."
+    },
+    {
+      "agent": "Hakem",
+      "role": "arbitrator",
+      "round": 3,
+      "message": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır."
+    }
+  ],
+  "final_answer": "[Hakem] Metin analizi tamamlandı. Ana temalar: (1) Temel argüman belirlendi, (2) Destekleyici kanıtlar değerlendirildi, (3) Sonuçlar sentezlendi. Özet: Metin, konuyu kapsamlı biçimde ele almakta ve güçlü argümanlar sunmaktadır.",
+  "total_tokens": 567,
+  "elapsed_time_sec": 0.558,
+  "agent_count": 3,
+  "timestamp": "20260324_235944_73"
+}
